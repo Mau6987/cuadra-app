@@ -1,0 +1,84 @@
+# Spec 007 — Onboarding: inicio de sesión → onboarding → Map (RF-1 a RF-8).
+# Requiere la app en modo demo:
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+
+# En demo, nuevo@demo.com entra con el onboarding sin terminar; el resto de
+# los correos ya lo terminaron y van al Map (RF-1).
+- tapOn:
+    id: "login_email"
+- inputText: "nuevo@demo.com"
+- tapOn:
+    id: "login_password"
+- inputText: "secreta123"
+- hideKeyboard
+- tapOn: "Entrar"
+# Android puede ofrecer guardar la contraseña en Google; se descarta.
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+
+# RF-1 y RF-10: el onboarding empieza en el país.
+- assertVisible: "¿En qué país vives?"
+- assertVisible: "Boliviano · BOB"
+- tapOn: "Continuar"
+
+# RF-2: la moneda principal, con la del país sugerida.
+- assertVisible: "Let's map your money."
+- assertVisible: ".*SUGERIDA"
+- assertVisible: "Puedes tener cuentas en otras monedas. MoneyMap no convierte entre ellas"
+- tapOn: "Continuar"
+
+# RF-3: el efectivo y una tarjeta; sus datos van en "Tu tarjeta".
+- assertVisible: "¿Dónde está tu dinero?"
+- tapOn:
+    id: "onboarding_cash"
+- inputText: "2500"
+- hideKeyboard
+- tapOn: "Banco Nacional de Bolivia"
+- tapOn: "Continuar"
+- assertVisible: "Tu tarjeta"
+# BUG-023: el saldo de la tarjeta es obligatorio (0 también vale).
+- tapOn:
+    id: "onboarding_card_balance"
+- inputText: "0"
+- hideKeyboard
+- tapOn:
+    id: "onboarding_card_last4"
+- inputText: "4821"
+- hideKeyboard
+- tapOn: "Guardar tarjeta"
+# La tarjeta guardada vuelve a las cuentas, ya en la lista.
+- assertVisible: "Tarjeta BNB terminada en 4821, agregada"
+- tapOn: "Continuar"
+
+# El periodo (mockup Onb-Periodo).
+- assertVisible: "¿Cada cuánto planificas?"
+- tapOn: "Mensual.*"
+- tapOn: "Continuar"
+
+# RF-5: el ingreso mensual.
+- assertVisible: "¿Cuánto recibes al mes?"
+- tapOn:
+    id: "onboarding_income_amount"
+- inputText: "3000"
+- hideKeyboard
+- tapOn: "Continuar"
+
+# RF-6: los gastos fijos.
+- assertVisible: "Tus gastos fijos del mes"
+- tapOn:
+    id: "onboarding_expense_amount_housing"
+- inputText: "700"
+- hideKeyboard
+- tapOn: "Ver mi MoneyMap"
+
+# RF-7 y RF-8: el resultado y el Map.
+- assertVisible: "Your MoneyMap is ready"
+- assertVisible: "Bs 1.800"
+- tapOn: "Ir al Map"
+# Flutter junta la tarjeta de Safe to Spend en un solo nodo de semántica.
+- assertVisible: ".*SAFE TO SPEND.*"

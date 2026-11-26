@@ -1,0 +1,85 @@
+# Recorrido completo de una persona nueva: registro → verificación →
+# "Tus datos" → onboarding → Map (spec 001 RF-2 a RF-5; spec 007 RF-1 a RF-8).
+# El mismo camino lo cubre test/app/sign_up_journey_test.dart.
+# Requiere la app en modo demo:
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+
+# Registro: solo el correo y el link (spec 001, RF-2 y RF-2b).
+- tapOn: "Crear cuenta"
+- assertVisible: "Tu correo"
+- tapOn:
+    id: "register_email"
+- inputText: "nueva@demo.com"
+- hideKeyboard
+- tapOn: "Enviar link"
+- assertVisible: "Revisa tu correo"
+- assertVisible: "nueva@demo.com"
+
+# Verificación: en demo el link cuenta como abierto (RF-2e).
+- tapOn: "Ya verifiqué · Continuar"
+- assertVisible: "Correo verificado"
+- tapOn: "Continuar"
+
+# "Tus datos" (RF-2f y RF-3).
+- assertVisible: "Tus datos"
+- assertVisible: "nueva@demo.com verificado"
+- tapOn:
+    id: "register_first_name"
+- inputText: "Ana"
+- tapOn:
+    id: "register_last_name"
+- inputText: "Rojas"
+- tapOn:
+    id: "register_password"
+- inputText: "Abcdefg12!"
+- tapOn:
+    id: "register_password_confirmation"
+- inputText: "Abcdefg12!"
+- hideKeyboard
+- assertVisible: "Las contraseñas coinciden"
+- scrollUntilVisible:
+    element:
+      id: "register_terms_checkbox"
+- tapOn:
+    id: "register_terms_checkbox"
+- tapOn: "Crear cuenta"
+
+# RF-5 (001) y RF-1 (007): la cuenta nueva abre el onboarding en el país.
+- assertVisible: "¿En qué país vives?"
+- tapOn: "Continuar"
+- assertVisible: "Let's map your money."
+- tapOn: "Continuar"
+
+# Solo el efectivo (RF-3).
+- assertVisible: "¿Dónde está tu dinero?"
+- tapOn:
+    id: "onboarding_cash"
+- inputText: "2500"
+- hideKeyboard
+- tapOn: "Continuar"
+
+# El periodo, el ingreso y un gasto fijo (RF-5 y RF-6).
+- assertVisible: "¿Cada cuánto planificas?"
+- tapOn: "Continuar"
+- assertVisible: "¿Cuánto recibes al mes?"
+- tapOn:
+    id: "onboarding_income_amount"
+- inputText: "3000"
+- hideKeyboard
+- tapOn: "Continuar"
+- assertVisible: "Tus gastos fijos del mes"
+- tapOn:
+    id: "onboarding_expense_amount_housing"
+- inputText: "700"
+- hideKeyboard
+- tapOn: "Ver mi MoneyMap"
+
+# RF-7 y RF-8: el resultado y el Map.
+- assertVisible: "Your MoneyMap is ready"
+- tapOn: "Ir al Map"
+# Flutter junta la tarjeta de Safe to Spend en un solo nodo de semántica.
+- assertVisible: ".*SAFE TO SPEND.*"

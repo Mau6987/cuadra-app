@@ -1,0 +1,50 @@
+# Spec 002, RF-7: una transferencia solo entre cuentas de la misma moneda.
+# El mismo camino lo cubre test/app/quick_add_journey_test.dart.
+# Requiere la app en modo demo:
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+- tapOn:
+    id: "login_email"
+- inputText: "ana@demo.com"
+- tapOn:
+    id: "login_password"
+- inputText: "secreta123"
+- hideKeyboard
+- tapOn: "Entrar"
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+# En un teléfono con rostro o huella la app ofrece usarlos; se deja para después.
+- tapOn:
+    text: "Ahora no"
+    optional: true
+- assertVisible: ".*SAFE TO SPEND.*"
+
+# "Registrar" → el ícono de transferir.
+- tapOn: "Registrar movimiento"
+- tapOn: "Transferir"
+
+# Desde Efectivo (BOB) solo se ofrece la otra cuenta en bolivianos.
+- assertVisible:
+    id: "transfer_to_demo-bnb"
+- assertNotVisible:
+    id: "transfer_to_demo-usd"
+- tapOn:
+    id: "keypad_2"
+- tapOn:
+    id: "keypad_5"
+- tapOn:
+    id: "keypad_0"
+- tapOn:
+    id: "transfer_to_demo-bnb"
+- tapOn:
+    id: "transfer_save"
+
+- assertVisible: "Transferencia registrada"
+- assertVisible: ".*SAFE TO SPEND.*"

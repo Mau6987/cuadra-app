@@ -1,0 +1,38 @@
+# Spec 003 — Inicio de sesión con correo (RF-1, RF-3, RF-4, RF-5).
+# Requiere la app en modo demo:
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+# Por si quedó abierto el aviso de guardar contraseña de una corrida anterior.
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+- assertVisible: "MoneyMap"
+- assertVisible: "Your money. Mapped."
+
+# Contraseña incorrecta: muestra el error y conserva el correo (RF-5).
+- tapOn:
+    id: "login_email"
+- inputText: "ana@demo.com"
+- tapOn:
+    id: "login_password"
+- inputText: "incorrecta"
+- hideKeyboard
+- tapOn: "Entrar"
+- assertVisible: "Correo o contraseña incorrectos"
+- assertVisible: "ana@demo.com"
+
+# Contraseña correcta: abre el Map (RF-4).
+- tapOn:
+    id: "login_password"
+- inputText: "secreta123"
+- hideKeyboard
+- tapOn: "Entrar"
+# Android puede ofrecer guardar la contraseña en Google; se descarta.
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+# Flutter junta la tarjeta de Safe to Spend en un solo nodo de semántica.
+- assertVisible: ".*SAFE TO SPEND.*"

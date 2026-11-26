@@ -1,0 +1,63 @@
+# Spec 004 (Map) y spec 003 (Safe to Spend): RF-1, RF-3 y el desglose.
+# Requiere la app en modo demo; sin MAP_API muestra los datos del mockup "10"
+# (con --dart-define=MAP_EMPTY=true, los del "10d · Map · sin datos"):
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+# Por si quedó abierto el aviso de guardar contraseña de una corrida anterior.
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+- tapOn:
+    id: "login_email"
+- inputText: "ana@demo.com"
+- tapOn:
+    id: "login_password"
+- inputText: "secreta123"
+- hideKeyboard
+- tapOn: "Entrar"
+# Android puede ofrecer guardar la contraseña en Google; se descarta.
+- tapOn:
+    id: "android:id/autofill_save_no"
+    optional: true
+
+# El Map abre en la moneda principal, con Safe to Spend destacado.
+# Flutter junta cada tarjeta en un solo nodo de semántica, así que los textos
+# se buscan dentro del nodo (".*texto.*").
+- assertVisible: ".*SAFE TO SPEND.*"
+- assertVisible: ".*Bs 4.200.*"
+- assertVisible: ".*Moneda principal.*"
+
+# Efectivo y Tarjeta con su cuenta principal; la tarjeta despliega las otras.
+- scrollUntilVisible:
+    element: "Tarjeta.*"
+- assertVisible: ".*Efectivo.*"
+- assertVisible: ".*BNB •• 4821.*"
+- assertVisible: ".*\\+1 más.*"
+- tapOn: "Tarjeta.*"
+- assertVisible: ".*Banco Unión.*"
+- tapOn: "Tarjeta.*"
+
+# "Todas": cada moneda por separado, sin sumarlas (RF-3).
+- scrollUntilVisible:
+    element: "Todas"
+    direction: UP
+- tapOn: "Todas"
+- assertVisible: ".*Cada moneda por separado, sin sumarlas.*"
+- assertVisible: ".*BOB · Boliviano · principal.*"
+
+# Una moneda sola.
+- tapOn: "USD"
+- assertVisible: '.*\$ 350.*'
+
+# El desglose de la moneda elegida (spec 003, RF-3).
+- tapOn: "Ver de dónde sale Safe to Spend.*"
+- assertVisible: ".*Saldo actual.*"
+- assertVisible: ".*Pagos fijos.*"
+- assertVisible: ".*Ahorro planificado.*"
+- assertVisible: ".*Aportes a metas.*"
+- assertVisible: ".*Estimación basada en tus datos.*"
+- tapOn: "Volver"
+- assertVisible: ".*SAFE TO SPEND.*"

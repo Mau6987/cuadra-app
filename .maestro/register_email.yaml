@@ -1,0 +1,38 @@
+# Spec 001 — Registro con correo verificado (RF-2 a RF-2f, RF-3, RF-5).
+# Requiere la app en modo demo:
+#   flutter run --dart-define=DEMO=true   (luego: maestro test .maestro)
+appId: com.moneymap.moneymap_app
+---
+- launchApp:
+    clearState: true
+- tapOn: "Crear cuenta"
+- assertVisible: "Tu correo"
+
+# Un correo con cuenta ofrece entrar, sin decir de quién es (RF-6).
+- tapOn:
+    id: "register_email"
+- inputText: "ocupado@demo.com"
+- hideKeyboard
+- tapOn: "Enviar link"
+- assertVisible: "Este correo ya tiene una cuenta"
+- assertVisible: "Ya tienes cuenta"
+
+# Un correo nuevo recibe el link (RF-2, RF-2b). Se reabre la app: Maestro toca
+# el centro del campo, y eraseText solo borraría lo que queda antes del cursor.
+- launchApp:
+    clearState: true
+- tapOn: "Crear cuenta"
+- tapOn:
+    id: "register_email"
+- inputText: "nueva@demo.com"
+- hideKeyboard
+- tapOn: "Enviar link"
+- assertVisible: "Revisa tu correo"
+- assertVisible: "nueva@demo.com"
+
+# En demo el link cuenta como abierto (RF-2e).
+- tapOn: "Ya verifiqué · Continuar"
+- assertVisible: "Correo verificado"
+- tapOn: "Continuar"
+- assertVisible: "Tus datos"
+- assertVisible: "nueva@demo.com verificado"

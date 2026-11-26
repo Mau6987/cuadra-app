@@ -1,0 +1,1923 @@
+{
+  "@@locale": "en",
+  "appTitle": "MoneyMap",
+  "appTagline": "Your money. Mapped.",
+  "commonBack": "Back",
+  "commonComingSoon": "Coming soon",
+  "moneyHidden": "•••",
+  "moneyHiddenAmount": "Hidden amount",
+  "demoBanner": "DEMO",
+  "errorNetwork": "No connection",
+  "errorUnknown": "Something went wrong. Try again.",
+  "sessionExpired": "Your session ended. Sign in again",
+  "registerTitle": "Create account",
+  "registerEmailTitle": "Your email",
+  "registerEmailSubtitle": "We'll send you a link to confirm it",
+  "registerEmailInvalid": "Check your email address, something's missing",
+  "registerEmailTaken": "This email already has an account",
+  "registerEmailTakenTitle": "You already have an account",
+  "registerEmailTakenBody": "Sign in with your password",
+  "registerForgotPassword": "Forgot your password?",
+  "registerSendLink": "Send link",
+  "verifyEmailTitle": "Check your email",
+  "verifyEmailExpiresIn": "The link expires in {minutes} min",
+  "@verifyEmailExpiresIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyEmailTapLink": "Tap the link we sent you",
+  "verifyEmailContinue": "I've verified it · Continue",
+  "verifyEmailResend": "Resend link",
+  "verifyEmailResendIn": "Resend in {time}",
+  "@verifyEmailResendIn": {
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "0:59"
+      }
+    }
+  },
+  "verifyEmailResent": "Link resent",
+  "verifyEmailChange": "Change email",
+  "verifyEmailNotSeenTitle": "Not confirmed yet",
+  "verifyEmailNotSeenBody": "Open the link from your email",
+  "verifyEmailExpiredTitle": "The link expired",
+  "verifyEmailExpiredBody": "It lasts 5 minutes. Request a new one.",
+  "verifyEmailSendNew": "Send new link",
+  "verifyEmailVerifiedTitle": "Email verified",
+  "verifyEmailVerifiedBody": "You can now create your account",
+  "verifyEmailVerifiedContinue": "Continue",
+  "verifyEmailRestart": "Verify your email again",
+  "detailsTitle": "Your details",
+  "resetEmailTitle": "Forgot your password?",
+  "resetEmailSubtitle": "Enter your email and we'll send you a 6-digit code to create a new one",
+  "resetBackToLogin": "Back to sign in",
+  "resetExpiresIn": "If your email has an account, we'll send you a 6-digit code. It expires in {minutes} min",
+  "@resetExpiresIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "resetSendCode": "Send code",
+  "resetCodeLabel": "6-digit code",
+  "resetCodeHint": "123456",
+  "resetCodeInvalid": "The code doesn't match or has expired. Request it again",
+  "resetVerifyCode": "Verify code",
+  "resetResendCode": "Resend code",
+  "resetCodeResent": "Code resent",
+  "resetDemoCode": "Demo mode: the code is 123456",
+  "resetNewTitle": "Create your new password",
+  "resetNewSubtitle": "When you save it, you'll be signed out on other devices",
+  "resetNewPasswordLabel": "New password",
+  "resetSave": "Save password",
+  "resetDoneTitle": "Password updated",
+  "resetDoneBody": "You can now sign in with your new password",
+  "resetSignIn": "Sign in",
+  "detailsEmailVerified": "{email} verified",
+  "@detailsEmailVerified": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "registerFirstNameLabel": "First name",
+  "registerFirstNameHint": "Ana",
+  "registerLastNameLabel": "Last name",
+  "registerLastNameHint": "Rojas",
+  "registerEmailLabel": "Email",
+  "registerEmailHint": "ana@email.com",
+  "registerPasswordLabel": "Password",
+  "registerPasswordConfirmLabel": "Confirm password",
+  "registerPasswordsMatch": "Passwords match",
+  "registerPasswordsDontMatch": "Passwords don't match",
+  "passwordShow": "Show password",
+  "passwordHide": "Hide password",
+  "registerPasswordStrengthWeak": "Weak password",
+  "registerPasswordStrengthFair": "Okay password",
+  "registerPasswordStrengthGood": "Strong password",
+  "registerPasswordStrengthStrong": "Very strong password",
+  "registerPasswordStrengthSemantics": "{label}, {level} of {total}",
+  "@registerPasswordStrengthSemantics": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "registerTermsPrefix": "I accept the ",
+  "registerTermsLink": "Terms",
+  "registerTermsMiddle": " and the ",
+  "registerPrivacyLink": "Privacy Policy",
+  "registerSubmit": "Create account",
+  "registerHaveAccount": "Already have an account? ",
+  "registerSignIn": "Sign in",
+  "registerErrorRequired": "This field is required",
+  "registerErrorPasswordShort": "Use at least {min} characters",
+  "@registerErrorPasswordShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "registerErrorTermsOutdated": "The terms changed. Update the app to accept them",
+  "registerErrorVerificationExpired": "Your verification expired. Request a new link",
+  "registerErrorEmailNotVerified": "We still don't see your verified email",
+  "placeholderQuickAddTitle": "Add",
+  "placeholderSettingsTitle": "Settings",
+  "placeholderNoticesTitle": "Notifications",
+  "placeholderAccountsTitle": "Accounts",
+  "placeholderMoneyFlowTitle": "Money Flow",
+  "navMap": "Map",
+  "navMovements": "Transactions",
+  "navGoals": "Goals",
+  "navScenarios": "Scenarios",
+  "navAgenda": "Agenda",
+  "navQuickAdd": "Add transaction",
+  "navMain": "Home",
+  "mapProfile": "Profile and settings",
+  "mapNotices": "Notifications",
+  "mapShowAmounts": "Show amounts",
+  "mapHideAmounts": "Hide amounts",
+  "mapCurrencies": "Currency",
+  "mapSafeToSpend": "SAFE TO SPEND",
+  "mapTotal": "total",
+  "mapIncome": "Income",
+  "mapExpenses": "Expenses",
+  "mapPayables": "Bills due",
+  "mapOpenBreakdown": "See where Safe to Spend comes from",
+  "mapStatusOnTrack": "{days, plural, =0{On track · last day} =1{On track · 1 day left} other{On track · {days} days left}}",
+  "@mapStatusOnTrack": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "mapStatusDaysLeft": "{days, plural, =0{Last day of the period} =1{1 day left} other{{days} days left}}",
+  "@mapStatusDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "mapMainCurrency": "Main currency",
+  "mapEstimate": "Estimate based on your data",
+  "mapNegative": "Your commitments this period are more than your available balance",
+  "mapError": "We couldn't calculate your Safe to Spend",
+  "mapRetry": "Try again",
+  "mapEmptyTitle": "Your map is empty",
+  "mapEmptyBody": "Add your income to see how much you can spend",
+  "mapNoAmount": "—",
+  "safeToSpendTitle": "Safe to Spend",
+  "safeToSpendBack": "Back",
+  "safeToSpendBalance": "Current balance",
+  "safeToSpendRecurring": "Fixed payments",
+  "safeToSpendPlannedSavings": "Planned savings",
+  "safeToSpendGoals": "Goal contributions",
+  "safeToSpendFree": "Left over",
+  "safeToSpendEditSavings": "Edit planned savings",
+  "safeToSpendDefineSavings": "Set",
+  "safeToSpendChart": "Current balance minus pending fixed payments, planned savings, and goal contributions: what's left free",
+  "safeToSpendPeriod": "Period from {start} to {end}",
+  "@safeToSpendPeriod": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "mapCash": "Cash",
+  "mapCard": "Card",
+  "mapCardShort": "{bank} •• {last4}",
+  "@mapCardShort": {
+    "placeholders": {
+      "bank": {
+        "type": "String"
+      },
+      "last4": {
+        "type": "String"
+      }
+    }
+  },
+  "mapAccountsMore": "{count, plural, =1{+1 more} other{+{count} more}}",
+  "@mapAccountsMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mapAccountsSeeAll": "See all accounts",
+  "mapAccountCash": "{code} · {name}",
+  "@mapAccountCash": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mapAccountCard": "Card •• {last4} · {code}",
+  "@mapAccountCard": {
+    "placeholders": {
+      "last4": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "mapSetupTitle": "Complete your map",
+  "mapSetupProgress": "{done} of {total}",
+  "@mapSetupProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mapSetupIncome": "Add your income",
+  "mapSetupFixedExpenses": "Add fixed expenses",
+  "mapSetupFirstExpense": "Record your first expense",
+  "mapSetupDone": "Done",
+  "mapBudgetsTitle": "Budgets",
+  "mapBudgetsEmpty": "Set a monthly limit for a category and see your spending pace.",
+  "mapPercent": "{value} %",
+  "@mapPercent": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "mapBudgetSemantics": "{category}: {value} % used",
+  "@mapBudgetSemantics": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "mapFlowTitle": "Money Flow",
+  "mapFlowNeeds": "Needs",
+  "mapFlowLifestyle": "Lifestyle",
+  "mapFlowGoals": "Goals",
+  "mapFlowAvailable": "Available",
+  "mapAllCurrencies": "All",
+  "mapAllNote": "Each currency separately, not added together",
+  "mapAllTitle": "{code} · {name}",
+  "@mapAllTitle": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mapAllMainTitle": "{code} · {name} · main",
+  "@mapAllMainTitle": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mapNoAccounts": "Add an account to see how much you can spend",
+  "loginLogoLabel": "MoneyMap logo",
+  "loginEmailLabel": "Email",
+  "loginEmailHint": "ana@email.com",
+  "loginPasswordLabel": "Password",
+  "loginSubmit": "Sign in",
+  "loginOrContinueWith": "or continue with",
+  "loginGoogle": "Google",
+  "loginApple": "Apple",
+  "loginGoogleSemantics": "Continue with Google",
+  "loginAppleSemantics": "Continue with Apple",
+  "loginErrorGoogleUnavailable": "Couldn't open Google on this phone",
+  "loginErrorGoogle": "Google didn't confirm your account. Try again",
+  "loginErrorAppleUnavailable": "Couldn't open Apple on this phone",
+  "loginErrorApple": "Apple didn't confirm your account. Try again",
+  "profileTitle": "Complete your profile",
+  "profileEmailFrom": "{email} · {provider}",
+  "@profileEmailFrom": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "profileErrorExpired": "Too much time passed. Sign in with {provider} again",
+  "@profileErrorExpired": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "profileErrorEmailRequired": "Enter your email to create the account",
+  "loginNewHere": "New here? ",
+  "loginCreateAccount": "Create account",
+  "loginErrorInvalidCredentials": "Email or password is incorrect",
+  "loginErrorRateLimited": "Too many attempts. Wait a moment and try again",
+  "onboardingStep": "Step {step} of {total}",
+  "@onboardingStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingLoadError": "We couldn't load your data",
+  "onboardingRetry": "Try again",
+  "onboardingContinue": "Continue",
+  "onboardingErrorPlanLimit": "Your plan doesn't allow another card. You can add it later from Plans",
+  "onboardingErrorCurrency": "That currency isn't available. Choose another",
+  "onboardingErrorCategory": "We couldn't find that category. You can add it later",
+  "onboardingCountryTitle": "What country do you live in?",
+  "onboardingCountrySubtitle": "We'll suggest your currency and the banks in your country",
+  "onboardingCountrySearch": "Search country",
+  "onboardingCountryEmpty": "We couldn't find that country",
+  "onboardingSuggestedCurrency": "Suggested currency",
+  "onboardingBanksCount": "{count, plural, =0{No banks} =1{1 bank} other{{count} banks}}",
+  "@onboardingBanksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingCurrencyTitle": "Let's map your money.",
+  "onboardingCurrencySubtitle": "Choose your main currency",
+  "onboardingCurrencySuggestion": "Suggested for {country}: {currency} ({symbol})",
+  "@onboardingCurrencySuggestion": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingCurrencyChange": "Change",
+  "onboardingCurrencySuggestedBadge": "SUGGESTED",
+  "onboardingCurrencyFreePlan": "With the Free plan you use 1 currency.",
+  "onboardingCurrencySeeAll": "See all {count} currencies",
+  "@onboardingCurrencySeeAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingCurrencySeeLess": "Show fewer",
+  "onboardingCurrencyNoConversion": "You can have accounts in other currencies. MoneyMap doesn't convert between them",
+  "onboardingAccountsTitle": "Where is your money?",
+  "onboardingAccountsSubtitle": "Your cash and the cards you use",
+  "onboardingCash": "Cash",
+  "onboardingCashLabel": "Cash balance in {currency}",
+  "@onboardingCashLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingCards": "Your cards",
+  "onboardingCardsFreeChip": "Free · 1 card",
+  "onboardingBankSearch": "Search bank or wallet",
+  "onboardingBankCustom": "Custom",
+  "onboardingErrorAmount": "Check the amount: it has more decimals than the currency uses",
+  "onboardingErrorValidation": "Check the details and try again",
+  "onboardingErrorIncomplete": "A step is missing: we'll take you there",
+  "onboardingBankOthers": "Others",
+  "onboardingBankAllTitle": "Banks and wallets",
+  "onboardingCardSaved": "Card added",
+  "onboardingCardSavedSemantics": "{bank} card ending in {last4}, added",
+  "@onboardingCardSavedSemantics": {
+    "placeholders": {
+      "bank": {
+        "type": "String"
+      },
+      "last4": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingCardsFreeNote": "Free plan: 1 card from 1 institution. For more, see the plans",
+  "onboardingCardBankName": "Bank or wallet",
+  "onboardingCardLast4": "Last 4 digits",
+  "onboardingCardLast4Invalid": "It's 4 numbers",
+  "onboardingCardLast4Required": "Enter the last 4 digits",
+  "onboardingCardBalance": "Current balance",
+  "onboardingCardTitle": "Your card",
+  "onboardingCustomCardTitle": "Custom card",
+  "onboardingCardEntity": "Institution",
+  "onboardingCardWriteManual": "Type it manually",
+  "onboardingCardFromCatalog": "Choose from the list",
+  "onboardingCardChange": "Change",
+  "onboardingCardDefaultBank": "My bank",
+  "onboardingCardPreviewBalance": "Balance",
+  "onboardingCardSave": "Save card",
+  "onboardingCashOnly": "Cash only for now",
+  "onboardingPeriodTitle": "How often do you plan?",
+  "onboardingPeriodSubtitle": "This is how we calculate what you have free each period",
+  "onboardingPeriodWeekly": "Weekly",
+  "onboardingPeriodWeeklyDetail": "Every Monday",
+  "onboardingPeriodSemiMonthly": "Twice a month",
+  "onboardingPeriodSemiMonthlyDetail": "Days 1 and 15",
+  "onboardingPeriodMonthly": "Monthly",
+  "onboardingPeriodMonthlyDetail": "Day 1 of each month",
+  "onboardingSkipIncomeAndExpenses": "Skip income and expenses",
+  "onboardingCardName": "{bank} card",
+  "@onboardingCardName": {
+    "placeholders": {
+      "bank": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingTotalAvailable": "Total available",
+  "onboardingIncomeTitle": "How much do you get each month?",
+  "onboardingOptional": "Optional. You can add it later.",
+  "onboardingIncomeLabel": "Monthly income in {currency}",
+  "@onboardingIncomeLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingIncomeMonthly": "Every month",
+  "onboardingIncomeOther": "Other income",
+  "onboardingIncomeFallback": "Monthly income",
+  "onboardingExpensesTitle": "Your fixed expenses this month",
+  "onboardingExpensesSubtitle": "Optional. You can add them later.",
+  "onboardingExpenseAdd": "Add fixed expense",
+  "onboardingExpenseName": "Expense name",
+  "onboardingExpenseAmountLabel": "Amount for {name}",
+  "@onboardingExpenseAmountLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingExpenseFallback": "Fixed expense",
+  "onboardingCommittedMonth": "Committed per month",
+  "onboardingSeeMoneyMap": "See my MoneyMap",
+  "onboardingReadyTitle": "Your MoneyMap is ready",
+  "onboardingSafeToSpend": "Safe to Spend",
+  "onboardingIncome": "Income",
+  "onboardingCommitted": "Committed",
+  "onboardingBalance": "Balance",
+  "onboardingGoalsLater": "Goals later",
+  "onboardingBudgetsLater": "Budgets later",
+  "onboardingFirstExpense": "Record my first expense",
+  "onboardingGoToMap": "Go to Map",
+  "onboardingAmountInvalid": "Check the amount",
+  "onboardingAmountTooLarge": "The amount is too large",
+  "onboardingAmountZero": "Enter an amount greater than 0",
+  "onboardingCardNameRequired": "Enter the bank or wallet name",
+  "onboardingExpenseNameRequired": "Give the expense a name",
+  "onboardingNameTooLong": "It's too long",
+  "nameNeedsText": "Use letters or numbers in the name, not only symbols or emojis",
+  "onboardingClearSearch": "Clear search",
+  "commonRetry": "Try again",
+  "placeholderPlansTitle": "Plans",
+  "accountsTitle": "Accounts",
+  "accountsNew": "New account",
+  "accountsNewTitle": "New account",
+  "accountsEditTitle": "Edit account",
+  "accountsEmpty": "You don't have any accounts yet. Add your cash or your card to get started.",
+  "accountsNotFound": "We couldn't find this account.",
+  "accountsDefault": "Default",
+  "accountsTypeLabel": "Account type",
+  "accountsTypeCash": "Cash",
+  "accountsTypeCard": "Card",
+  "accountsName": "Name",
+  "accountsNameHintCash": "Cash",
+  "accountsNameHintCard": "Visa BNB",
+  "accountsBalance": "Current balance",
+  "accountsCurrency": "Currency",
+  "accountsCurrencyHint": "The currency can only be corrected while the account has no transactions.",
+  "accountsCurrencySearch": "Search by code or name",
+  "accountsCurrencyNoMatch": "No currencies with that name",
+  "accountsMyCurrencies": "My currencies",
+  "accountsOtherCurrencies": "Other currencies",
+  "accountsMainCurrency": "Main currency",
+  "accountsLast4": "Last 4",
+  "accountsBank": "Financial institution",
+  "accountsBankHint": "Choose your bank",
+  "accountsSave": "Save",
+  "accountsSeePlans": "See plans",
+  "accountsCreateAnother": "Create another account",
+  "accountsErrorNameEmpty": "Give the account a name",
+  "accountsErrorNameTooLong": "It's too long",
+  "accountsErrorLast4": "Enter the last 4 digits",
+  "accountsErrorBank": "Choose the financial institution",
+  "accountsErrorAmount": "Check the amount",
+  "accountsErrorPlanLimit": "Your plan doesn't allow more cards",
+  "accountsErrorNameTaken": "You already have an account with that name",
+  "accountsErrorCurrencyLocked": "This account already has transactions: its currency can't be changed. Create another account in that currency.",
+  "accountsErrorCurrencyUnavailable": "That currency is no longer available",
+  "accountsErrorValidation": "Check the account details",
+  "quickAddTitle": "Add",
+  "quickAddKind": "Transaction type",
+  "quickAddExpense": "Expense",
+  "quickAddIncome": "Income",
+  "quickAddAmountLabel": "Amount: {amount}",
+  "@quickAddAmountLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "quickAddCategory": "Category",
+  "quickAddMoreCategories": "More",
+  "quickAddKeypad": "Number keypad",
+  "quickAddComma": "Decimal comma",
+  "quickAddDelete": "Delete",
+  "quickAddToday": "Today",
+  "quickAddSave": "Save",
+  "quickAddDescription": "Description (optional)",
+  "quickAddDescriptionHint": "E.g.: Lunch with the team",
+  "descriptionTooLong": "The description can have up to 200 characters",
+  "quickAddSavedExpense": "Expense recorded",
+  "quickAddSavedIncome": "Income recorded",
+  "quickAddReceiptFailed": "Expense recorded, but we couldn't upload the receipt. Attach it from the expense.",
+  "quickAddNoAccounts": "To record a transaction, first create an account.",
+  "quickAddErrorNetwork": "No connection. Your data is still here: tap Save to retry.",
+  "quickAddErrorCurrencyMismatch": "That amount isn't in this account's currency",
+  "movementsEmpty": "You haven't recorded any transactions yet. Tap + for the first one.",
+  "movementsNoMatch": "No transactions match this filter.",
+  "movementsToday": "Today",
+  "movementsYesterday": "Yesterday",
+  "movementsMore": "See more",
+  "movementsLoading": "Loading…",
+  "movementsAll": "All",
+  "movementsExpenses": "Expenses",
+  "movementsIncomes": "Income",
+  "movementsTransfers": "Transfers",
+  "movementsGoals": "Goals",
+  "movementsGoalContribution": "Contribution to {goal}",
+  "movementsGoalWithdrawal": "Withdrawal from {goal}",
+  "movementsGoalsEmpty": "No goal contributions or withdrawals match these filters.",
+  "movementsAccountFilter": "Filter by account",
+  "movementsAllAccounts": "All accounts",
+  "movementsTransfer": "Transfer",
+  "movementsNoCategory": "No category",
+  "movementTitle": "Transaction",
+  "movementNotFound": "We couldn't find this transaction.",
+  "movementAccount": "Account",
+  "movementOtherCurrency": "To use another currency, delete this transaction and record it in an account in that currency.",
+  "movementDate": "Date",
+  "movementDescription": "Description",
+  "movementDescriptionText": "The description needs letters or numbers, not only symbols or emojis",
+  "movementAmount": "Amount",
+  "movementSave": "Save changes",
+  "movementDelete": "Delete transaction",
+  "movementDeleteTitle": "Delete this transaction?",
+  "movementDeleteBody": "The amount goes back to its account's balance.",
+  "movementDeleteCancel": "Cancel",
+  "movementDeleteConfirm": "Delete",
+  "moneyFlowTitle": "Money Flow",
+  "moneyFlowIncome": "Income",
+  "moneyFlowNeeds": "Needs",
+  "moneyFlowLifestyle": "Lifestyle",
+  "moneyFlowGoals": "Goals",
+  "moneyFlowAvailable": "Available",
+  "moneyFlowNoAccounts": "Create an account to see where your money goes.",
+  "moneyFlowNoCategories": "No expenses in this group this period.",
+  "moneyFlowMonth": "Month",
+  "goalsNew": "New goal",
+  "goalsNewTitle": "New goal",
+  "goalsEditTitle": "Edit goal",
+  "goalsEmpty": "You don't have goals yet. Create your first one to see how your savings progress.",
+  "goalsNotFound": "We couldn't find this goal.",
+  "goalsAchieved": "Achieved",
+  "goalsPaused": "Paused",
+  "goalsProgress": "{percent} percent progress",
+  "@goalsProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "goalsPriority": "Priority",
+  "goalsPriority1": "Very high",
+  "goalsPriority2": "High",
+  "goalsPriority3": "Medium",
+  "goalsPriority4": "Low",
+  "goalsPriority5": "Very low",
+  "goalsName": "Name",
+  "goalsNameHint": "Emergency fund",
+  "goalsTarget": "Target amount",
+  "goalsDate": "Target date",
+  "goalsNoDate": "No date",
+  "goalsCreate": "Create goal",
+  "goalsSave": "Save changes",
+  "goalsErrorName": "Give the goal a name",
+  "goalsErrorPlanLimit": "Your plan doesn't allow more active goals",
+  "goalsOf": "of",
+  "goalsContribute": "Contribute",
+  "goalsContributeTo": "Contribute to {name}",
+  "goalsWithdraw": "Withdraw",
+  "goalsWithdrawFrom": "Withdraw from {name}",
+  "goalsWithdrawAvailable": "Saved in the goal",
+  "goalsWithdrawTo": "Which account does it go back to?",
+  "goalsContributeFrom": "Which account does it come from?",
+  "goalsNoAccountIn": "You don't have an account in {currency}.",
+  "goalsErrorInsufficient": "You can't take out more than the goal has",
+  "goalsErrorAccountBalance": "The account doesn't have enough balance",
+  "goalsContributeRemaining": "Still needs",
+  "goalsContributeComplete": "Complete goal",
+  "goalsErrorExceedsRemaining": "The goal only needs what is left: you can't add more",
+  "goalsErrorClosed": "This goal is already achieved or archived: it can't take more contributions",
+  "goalsErrorCurrency": "The account must be in the goal's currency",
+  "@goalsContributeTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsDelete": "Delete goal",
+  "goalsDeleteTitle": "Delete {name}?",
+  "@goalsDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsDeleteBody": "The goal and its contributions are deleted.",
+  "goalsDeleteSavedTitle": "This goal has {amount} saved",
+  "@goalsDeleteSavedTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsDeleteSavedBody": "Choose the account the money goes back to before deleting it.",
+  "goalsDeleteWithdrawAndDelete": "Withdraw and delete",
+  "goalsDeleteNoAccount": "You don't have an account in {currency}. Create one to return the money.",
+  "@goalsDeleteNoAccount": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsErrorHasSaved": "This goal has savings. Withdraw them to an account before deleting it.",
+  "loginBiometric": "Face or fingerprint",
+  "unlockOfferTitle": "Next time, sign in with your face or fingerprint?",
+  "unlockOfferBody": "Your phone verifies it's you. MoneyMap never sees or stores your biometrics.",
+  "unlockOfferEnableFace": "Enable face",
+  "unlockOfferEnableFingerprint": "Enable fingerprint",
+  "unlockOfferLater": "Not now",
+  "unlockHello": "Hi, {name}",
+  "@unlockHello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unlockHelloAlone": "Hi",
+  "unlockPrivacy": "Verified by your phone · we don't store biometrics",
+  "unlockReason": "Open your MoneyMap session",
+  "unlockUseFace": "Use face",
+  "unlockUseFingerprint": "Use fingerprint",
+  "unlockPassword": "Password",
+  "settingsLogout": "Sign out",
+  "settingsLogoutTitle": "Sign out?",
+  "settingsLogoutBody": "To sign in again on this phone you'll need your password. Face or fingerprint unlock will be turned off.",
+  "affordTitle": "Can I Afford It?",
+  "affordAmount": "How much does it cost?",
+  "affordCategory": "Category",
+  "affordNoCategory": "No category",
+  "affordAnalyze": "Analyze",
+  "affordYesTitle": "You can afford it",
+  "affordYesLeft": "You'd have {amount} left after everything",
+  "@affordYesLeft": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "affordNotYetTitle": "You can't afford it yet",
+  "affordNotYetMissing": "You're {amount} short",
+  "@affordNotYetMissing": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "affordAvailable": "Available for this purchase",
+  "affordBalance": "Balance today",
+  "affordPending": "Bills due",
+  "affordPlannedSavings": "Planned savings",
+  "affordGoalContributions": "Goals",
+  "affordSafeToSpend": "Safe to Spend",
+  "affordIncomeInPeriod": "Income still to come",
+  "affordVariableLeft": "Variable spending left",
+  "affordBreakdownNote": "We only subtract the variable spending for the days left in the period.",
+  "affordGoalDelay": "{count, plural, =0{No delay} =1{1 month behind} other{{count} months behind}}",
+  "@affordGoalDelay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "affordGoalNoPace": "No savings pace",
+  "affordNotYetWhen": "You could buy it in {month}",
+  "@affordNotYetWhen": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "affordCurveToday": "Today",
+  "affordCurveSavings": "Your savings",
+  "affordCurvePrice": "Price",
+  "affordCurveNote": "The curve starts at what is available, not at the balance: it already counts the income still to come.",
+  "affordCurveSemantics": "Your savings grow {surplus} a month and reach {amount} in {month}",
+  "@affordCurveSemantics": {
+    "placeholders": {
+      "surplus": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "affordNotYetNoSurplus": "With your current income and expenses, the numbers don't add up. Adjust your recurring items or your savings to see a date.",
+  "affordGoalsInfo": "If you paid for it with your goals:",
+  "affordLimitedHistory": "There are no full months of history yet: variable spending is estimated from this month so far.",
+  "affordMonthly": "Per month",
+  "affordPeriod": "From {start} to {end}",
+  "@affordPeriod": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "affordMonthlyIncome": "Income",
+  "affordMonthlyExpenses": "Expenses",
+  "affordMonthlyGoals": "Goals",
+  "affordMonthlySavings": "Savings",
+  "affordMonthlySurplus": "You have left",
+  "affordEstimate": "It's an estimate, not advice.",
+  "affordEmpty": "Enter the price and tap Analyze to see if you can afford it after your income and expenses. Nothing is saved.",
+  "storyTitle": "Money Story",
+  "storyEmpty": "Your first Money Story arrives when the month closes.",
+  "storyFirstMonth": "It's your first month in this currency: there's no previous month to compare yet.",
+  "storyRate": "savings",
+  "storyRateLabel": "You saved {rate} of what came in",
+  "@storyRateLabel": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "storyIncome": "You earned",
+  "storyExpense": "You spent",
+  "storySavings": "You saved",
+  "storyDeficit": "You overspent",
+  "storyMapEntry": "How last month went",
+  "storyVersus": "Vs. {month}",
+  "@storyVersus": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storySavingsRow": "Savings",
+  "storySame": "= same",
+  "storyTopBefore": "Highest expense last month · {category}",
+  "@storyTopBefore": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "storyGoalsBefore": "Goal contributions last month",
+  "storySummary": "In {month}, {income} came in and {expense} went out.",
+  "@storySummary": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "income": {
+        "type": "String"
+      },
+      "expense": {
+        "type": "String"
+      }
+    }
+  },
+  "storySaved": "You saved {savings}: {rate} % of what came in.",
+  "@storySaved": {
+    "placeholders": {
+      "savings": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "storyOverspent": "{deficit} more went out than came in. Here's something you might want to look at.",
+  "@storyOverspent": {
+    "placeholders": {
+      "deficit": {
+        "type": "String"
+      }
+    }
+  },
+  "storyBalanced": "What went out matched what came in.",
+  "storyTopCategory": "Your biggest expense was {category}: {amount}.",
+  "@storyTopCategory": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storyGoalsContributed": "You contributed {amount} to your goals.",
+  "@storyGoalsContributed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storyIncomeUp": "{difference} more came in than in {month}.",
+  "@storyIncomeUp": {
+    "placeholders": {
+      "difference": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storyIncomeDown": "{difference} less came in than in {month}.",
+  "@storyIncomeDown": {
+    "placeholders": {
+      "difference": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storyIncomeSame": "The same amount came in as in {month}.",
+  "@storyIncomeSame": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storySavingsUp": "You saved {difference} more than in {month}.",
+  "@storySavingsUp": {
+    "placeholders": {
+      "difference": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storySavingsDown": "You saved {difference} less than in {month}.",
+  "@storySavingsDown": {
+    "placeholders": {
+      "difference": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "storySavingsSame": "You saved the same as in {month}.",
+  "@storySavingsSame": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPersonalization": "Personalization",
+  "settingsCategories": "Categories",
+  "settingsBiometric": "Face or fingerprint",
+  "settingsPassword": "Password",
+  "settingsProfile": "Profile",
+  "settingsSaveFailed": "We couldn't save the change. Try again",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "Phone setting",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsAccent": "Accent color",
+  "settingsPrivateMode": "Open with amounts hidden",
+  "settingsPrivateModeHint": "\"•••\" is shown until you tap the eye",
+  "settingsWeekStart": "Week starts on",
+  "settingsWeekMonday": "Monday",
+  "settingsWeekSunday": "Sunday",
+  "settingsWeekStartHint": "Choose the day your week starts on. It's used in calendars and weekly summaries.",
+  "settingsLanguage": "Language",
+  "settingsLanguageHint": "Changes right away. With \"System\" we use your phone's language.",
+  "settingsLanguageOnly": "For now MoneyMap is only in Spanish.",
+  "settingsLanguageSystem": "System",
+  "settingsLanguageSpanish": "Español",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguagePortuguese": "Português",
+  "settingsLanguageFrench": "Français",
+  "settingsLanguageItalian": "Italiano",
+  "settingsLanguageGerman": "Deutsch",
+  "settingsLanguageDutch": "Nederlands",
+  "settingsLanguagePolish": "Polski",
+  "settingsLanguageSwedish": "Svenska",
+  "settingsLanguageRomanian": "Română",
+  "profileFirstName": "First name",
+  "profileLastName": "Last name",
+  "profileDisplayName": "What should we call you?",
+  "profileEmail": "Email",
+  "profileCountry": "Country",
+  "profileCity": "City",
+  "profileOccupation": "Occupation",
+  "profileRequired": "This field is required",
+  "profileSave": "Save",
+  "occupationStudent": "Student",
+  "occupationEmployee": "Employee",
+  "occupationSelfEmployed": "Self-employed",
+  "occupationEntrepreneur": "Entrepreneur",
+  "occupationUnemployed": "Unemployed",
+  "occupationRetired": "Retired",
+  "occupationOther": "Other",
+  "categoriesNew": "New category",
+  "categoriesEdit": "Edit category",
+  "categoriesExpenses": "Expenses",
+  "categoriesIncomes": "Income",
+  "categoriesExpense": "Expense",
+  "categoriesIncome": "Income",
+  "categoriesName": "Name",
+  "categoriesIcon": "Icon",
+  "categoriesColor": "Color",
+  "categoriesDelete": "Delete category",
+  "categoriesDeleteTitle": "Delete {name}?",
+  "@categoriesDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "categoriesDeleteBody": "Its transactions aren't lost: they become \"No category\".",
+  "categoriesErrorNameTaken": "You already have a category with that name",
+  "categoriesErrorTypeInUse": "It already has transactions: it can't switch from expense to income or vice versa",
+  "categoriesErrorInUse": "A fixed expense or income uses it. Change its category and try again",
+  "settingsDeleteAccount": "Delete account",
+  "deleteAccountTitle": "Delete account",
+  "deleteAccountLead": "Your account and all your data (accounts, transactions, goals, and settings) are deleted in 30 days.",
+  "deleteAccountCancelHint": "If you sign in again before that date, the deletion is canceled.",
+  "deleteAccountSessions": "You're signed out on all your devices.",
+  "deleteAccountPasswordLabel": "Confirm with your password",
+  "deleteAccountConfirm": "Delete my account",
+  "deleteAccountOr": "or confirm with",
+  "deleteAccountGoogleSemantics": "Confirm with Google",
+  "deleteAccountAppleSemantics": "Confirm with Apple",
+  "deleteAccountWrongPassword": "The password doesn't match",
+  "deleteAccountDoneTitle": "Your account will be deleted on {date}",
+  "@deleteAccountDoneTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteAccountDoneBody": "If you change your mind, sign in before that date and the deletion is canceled.",
+  "deleteAccountDoneOk": "Got it",
+  "forecastTitle": "Forecast",
+  "forecastHorizons": "Horizon",
+  "forecastDays": "{days} d",
+  "@forecastDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "forecastDaysLong": "{days} days",
+  "@forecastDaysLong": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "forecastToday": "Today",
+  "forecastOnDate": "On {date} you'll have",
+  "@forecastOnDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastVsToday": "{amount} vs today",
+  "@forecastVsToday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastChartSemantics": "Projected balance: {today} today, {d30} in 30 days, {d60} in 60, and {d90} in 90",
+  "@forecastChartSemantics": {
+    "placeholders": {
+      "today": {
+        "type": "String"
+      },
+      "d30": {
+        "type": "String"
+      },
+      "d60": {
+        "type": "String"
+      },
+      "d90": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastAssumptionsTitle": "WHERE IT COMES FROM",
+  "forecastEvery30": "EVERY 30 DAYS",
+  "forecastRowBalance": "You have today",
+  "forecastRowBalanceSub": "Balance of your accounts",
+  "forecastRowIncome": "Fixed income",
+  "forecastRowIncomeSub": "Those due in the next 30 days",
+  "forecastRowExpenses": "Fixed payments",
+  "forecastRowExpensesSub": "Those due in the next 30 days",
+  "forecastRowGoals": "Goals",
+  "forecastRowGoalsSub": "What you set aside each month",
+  "forecastRowVariable": "Day to day",
+  "forecastRowVariableSub": "{count, plural, =0{What's spent so far this month, scaled to 30 days} =1{Your last month's average} other{Your average over the last {count} months}}",
+  "@forecastRowVariableSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "forecastFootnote": "Estimate using your averages · not a recommendation",
+  "forecastGoesNegative": "At this pace, your balance would go below zero around {date}.",
+  "@forecastGoesNegative": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastLimitedHistory": "You still have little history: the estimate improves with more transactions.",
+  "forecastNoAccounts": "Add an account to see where your balance is heading.",
+  "mapForecastTitle": "In 30 days · {date}",
+  "@mapForecastTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "mapForecastToday": "You have today",
+  "mapForecastIncome": "Coming in",
+  "mapForecastExpenses": "Fixed payments",
+  "mapForecastOpen": "Open Forecast",
+  "whatIfTitle": "What If?",
+  "whatIfPeriod": "Period",
+  "whatIfPeriodMonth": "Month",
+  "whatIfPeriodSemiMonthly": "Fortnight",
+  "whatIfPeriodWeekly": "Week",
+  "whatIfCurrency": "Currency",
+  "whatIfSource": "Where does it come from?",
+  "whatIfAllAccounts": "All accounts",
+  "whatIfTotal": "Period total",
+  "whatIfRange": "From {start} to {end}",
+  "@whatIfRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfGeneral": "How you're doing overall",
+  "whatIfToday": "Today {amount}",
+  "@whatIfToday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfVsReal": "{amount} vs actual",
+  "@whatIfVsReal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfReset": "Reset",
+  "whatIfExpensesTitle": "Expenses",
+  "whatIfIncomeTitle": "Income",
+  "whatIfOtherExpenses": "Other expenses",
+  "whatIfOtherIncome": "Other income",
+  "whatIfNoCategory": "No category",
+  "whatIfGoalWhen": "{count, plural, =0{Already there} =1{You get there in 1 month} other{You get there in {count} months}}",
+  "@whatIfGoalWhen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIfGoalNever": "Never",
+  "whatIfNothingSaved": "Nothing is saved: it's an estimate, not advice.",
+  "whatIfAmountOf": "Amount for {name}",
+  "@whatIfAmountOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfSlider": "{name}: {amount}",
+  "@whatIfSlider": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfKinds": "What changes",
+  "whatIfKindIncome": "Income",
+  "whatIfKindExpense": "Fixed expense",
+  "whatIfKindGoal": "Goal contribution",
+  "whatIfKindSavings": "Savings",
+  "whatIfIncomeUp": "Goes up",
+  "whatIfIncomeDown": "Goes down",
+  "whatIfExpenseAdd": "Add it",
+  "whatIfExpenseRemove": "Remove it",
+  "whatIfAmountMonthly": "How much per month?",
+  "whatIfAmountGoal": "New contribution per month",
+  "whatIfAmountSavings": "New savings for the period",
+  "whatIfGoalPick": "Goal",
+  "whatIfNoGoals": "You don't have active goals in this currency",
+  "whatIfChangeNumber": "Change {number}",
+  "@whatIfChangeNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIfSecond": "Second change",
+  "whatIfRemove": "Remove this change",
+  "whatIfSimulate": "Simulate",
+  "whatIfEmpty": "Choose what changes and tap Simulate to see your Safe to Spend, balance, and goals before and after. Nothing is saved.",
+  "whatIfSafeSemantics": "Safe to Spend goes from {before} to {after}",
+  "@whatIfSafeSemantics": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfBefore": "Before",
+  "whatIfAfter": "With the changes",
+  "whatIfChartSemantics": "Balance at 30, 60, and 90 days. Before: {before}. With the changes: {after}",
+  "@whatIfChartSemantics": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfGoalsTitle": "Your goals",
+  "whatIfGoalSame": "{month} · same",
+  "@whatIfGoalSame": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfGoalMove": "{from} → {to}",
+  "@whatIfGoalMove": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfGoalLater": "{count, plural, =1{1 month behind} other{{count} months behind}}",
+  "@whatIfGoalLater": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIfGoalEarlier": "{count, plural, =1{1 month earlier} other{{count} months earlier}}",
+  "@whatIfGoalEarlier": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIfGoesNegative": "With these changes, your balance would go below zero around {date}.",
+  "@whatIfGoesNegative": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfAssumptions": "Assumptions: period from {start} to {end} and savings of {before} per month ({after} with the changes). It's an estimate, not advice.",
+  "@whatIfAssumptions": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "whatIfErrorGoal": "That goal is no longer available: choose another",
+  "menuTitle": "All screens",
+  "menuOpen": "All screens",
+  "menuSectionToday": "Your money today",
+  "menuSectionMoney": "Accounts and transactions",
+  "menuSectionPlans": "Goals and scenarios",
+  "menuSectionAccount": "Your account",
+  "menuMoneyStory": "Money Story",
+  "menuNewAccount": "New account",
+  "menuIncome": "Fixed income",
+  "menuFixedExpenses": "Fixed expenses",
+  "menuSoon": "Soon",
+  "menuSoonSemantics": "{name}, coming soon",
+  "@menuSoonSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "movementsSearch": "Search",
+  "movementsFilters": "Filters",
+  "movementsClear": "Clear",
+  "movementsDates": "Date",
+  "movementsDatesAll": "All",
+  "movementsThisMonth": "This month",
+  "movementsLastMonth": "Last month",
+  "movementsRange": "Range",
+  "movementsCategory": "Category",
+  "movementsAccount": "Account",
+  "movementsAllCategories": "All",
+  "movementsShow": "Show transactions",
+  "movementsThisWeek": "This week",
+  "movementsLastWeek": "Last week",
+  "movementsThisHalf": "This half-month",
+  "movementsLastHalf": "Previous half-month",
+  "movementsThisPeriod": "This period",
+  "movementsLastPeriod": "Last period",
+  "budgetsTitle": "Budgets",
+  "budgetsNew": "New budget",
+  "budgetsNewTitle": "New budget",
+  "budgetsEditTitle": "Edit budget",
+  "budgetsEmpty": "You don't have budgets yet. Set a monthly limit for a category and see your spending pace.",
+  "budgetsNotFound": "We couldn't find this budget.",
+  "budgetsCategory": "Category",
+  "budgetsNoFreeCategory": "All your expense categories already have a budget in this currency.",
+  "budgetsErrorCategory": "Choose an expense category",
+  "budgetsLimit": "Monthly limit",
+  "budgetsRepeats": "Repeats every month",
+  "budgetsAlerts": "Alert at 80 % and 100 %",
+  "budgetsSafeToSpendNote": "It doesn't change your Safe to Spend. What you don't spend doesn't roll over to next month.",
+  "budgetsCreate": "Create budget",
+  "budgetsSave": "Save changes",
+  "budgetsDelete": "Delete budget",
+  "budgetsDeleteTitle": "Delete the {category} budget?",
+  "@budgetsDeleteTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsDeleteBody": "Your expenses don't change; you just stop seeing the limit and its pace.",
+  "budgetsErrorPlanLimit": "Your plan doesn't allow more budgets",
+  "budgetsErrorExists": "That category already has a budget in this currency",
+  "budgetsPaceOnTrack": "On pace",
+  "budgetsPaceABitFast": "A bit fast",
+  "budgetsPaceTooFast": "Too fast",
+  "budgetsOverspent": "Over the limit",
+  "budgetsPaceTooEarly": "The pace shows up from the fourth day of the month.",
+  "budgetsProjection": "Month end ≈",
+  "budgetsProjectionLead": "At this pace you'd end the month at",
+  "budgetsLeft": "You have left",
+  "budgetsOverBy": "You're over by",
+  "budgetsMonthDay": "Month: day {day} of {days} · {percent} %",
+  "@budgetsMonthDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "budgetsMonthAt": "Month at {percent} %",
+  "@budgetsMonthAt": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "budgetsRepeatNote": "Each budget resets to zero at the start of the month.",
+  "budgetsUsageSemantics": "{used} % used; the month is at {month} %",
+  "@budgetsUsageSemantics": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "budgetsChartSemantics": "Your spending and its projection at month close, next to the ideal pace to the limit",
+  "budgetsChartSpent": "Your spending",
+  "budgetsChartIdeal": "Ideal pace",
+  "placeholderBudgetsTitle": "Budgets",
+  "goalsForecast": "At your current pace, you'll reach {name} in {month}.",
+  "@goalsForecast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsForecastLate": "Behind schedule: at your current pace, you'll reach it in {month}.",
+  "@goalsForecastLate": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsForecastNone": "Make a contribution to estimate when you'll reach it.",
+  "goalsSuggested": "To reach your date, contribute {amount} {period, select, weekly{a week} semi_monthly{every two weeks} other{a month}}.",
+  "@goalsSuggested": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsForecastTooFar": "At this pace the date is too far away. Contribute more to estimate.",
+  "goalsReached": "You did it!",
+  "goalsEstimated": "Estimated",
+  "goalsLeft": "Left",
+  "goalsMonths": "{count, plural, =0{This month} =1{1 month} other{{count} months}}",
+  "@goalsMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "transferTitle": "Transfer",
+  "transferFrom": "From",
+  "transferTo": "To",
+  "transferNoDestination": "You don't have another account in {currency}",
+  "@transferNoDestination": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "transferNote": "Only between accounts in the same currency. It doesn't change your Safe to Spend.",
+  "transferSave": "Transfer",
+  "transferSaved": "Transfer recorded",
+  "transferErrorCurrency": "Both accounts have to be in the same currency",
+  "transferErrorAccount": "One of the accounts no longer exists. Choose another.",
+  "recurringIncomeTitle": "Fixed income",
+  "recurringExpenseTitle": "Fixed expenses",
+  "recurringNewIncome": "New fixed income",
+  "recurringNewExpense": "New fixed expense",
+  "recurringEditTitle": "Edit",
+  "recurringIncomeEmpty": "You don't have fixed income yet. Add your salary so Safe to Spend knows when it comes in.",
+  "recurringExpenseEmpty": "You don't have fixed expenses yet. Add rent, utilities, or subscriptions.",
+  "recurringWeekly": "Every week",
+  "recurringBiweekly": "Every two weeks",
+  "recurringMonthly": "Every month",
+  "recurringYearly": "Every year",
+  "recurringNextDue": "Next: {date}",
+  "@recurringNextDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "recurringMarkPaid": "Mark as paid",
+  "recurringMarkReceived": "Mark as received",
+  "recurringPayBody": "It's recorded today, with its amount, in the account you choose, and moves to the next due date.",
+  "recurringPayConfirm": "Record",
+  "recurringPaid": "Recorded",
+  "recurringSkip": "I already paid it elsewhere",
+  "recurringSkipIncome": "I already got it elsewhere",
+  "recurringSkipped": "Moved to the next due date",
+  "recurringDescription": "What is it?",
+  "recurringIncomeHint": "Salary",
+  "recurringExpenseHint": "Rent",
+  "recurringAccount": "Account",
+  "recurringAmount": "Amount",
+  "recurringFrequency": "Repeats",
+  "recurringStart": "First due date",
+  "recurringErrorDescription": "Say what it is",
+  "recurringErrorCategory": "Choose a category",
+  "recurringSafeToSpendNote": "Safe to Spend deducts it while it's pending in the period. The currency is the account's.",
+  "recurringCreate": "Save",
+  "recurringDelete": "Deactivate",
+  "recurringDeleteTitle": "Deactivate {name}?",
+  "@recurringDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recurringDeleteBody": "It stops coming due. The transactions it already recorded stay.",
+  "recurringErrorPlanLimit": "Your plan doesn't allow more recurring items",
+  "recurringNotFound": "We couldn't find this recurring item.",
+  "moneySettingsTitle": "Currency and savings",
+  "moneySettingsMain": "Main currency",
+  "moneySettingsMainHint": "It's the one the Map and reports show first. Chosen from My currencies.",
+  "moneySettingsMainConfirmTitle": "Use {code} as your main currency?",
+  "@moneySettingsMainConfirmTitle": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "moneySettingsMainConfirmBody": "Your amounts don't change: only which currency you see first.",
+  "moneySettingsChange": "Change",
+  "moneySettingsMine": "My currencies",
+  "moneySettingsAdd": "Add currency",
+  "moneySettingsRemove": "Remove {code}",
+  "@moneySettingsRemove": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "moneySettingsLockedMain": "It's your main currency",
+  "moneySettingsLockedAccounts": "It has active accounts",
+  "moneySettingsSavings": "Planned savings",
+  "moneySettingsSavingsHint": "What you set aside each period, in {code}. Safe to Spend deducts it; 0 if you don't set anything aside.",
+  "@moneySettingsSavingsHint": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "moneySettingsSaved": "Saved",
+  "moneySettingsErrorInUse": "It can't be removed: it's the main one or has active accounts",
+  "noticesSettingsTitle": "Notifications",
+  "noticeMoneyStory": "Monthly Money Story",
+  "noticeRecurring": "Upcoming payments",
+  "noticeGoalMilestone": "Goal milestones",
+  "noticeGoalAchieved": "Goal achieved",
+  "noticeBudgetThreshold": "Budget at 80 %",
+  "noticeBudgetExceeded": "Budget exceeded",
+  "noticeSecurity": "Account security",
+  "noticeAlwaysOn": "Always on",
+  "noticeSaveError": "We couldn't save the change. Try again.",
+  "inboxUnread": "{count, plural, =1{1 unread} other{{count} unread}}",
+  "@inboxUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inboxAllRead": "All read",
+  "inboxMarkRead": "Mark all as read",
+  "inboxMarkError": "Couldn't mark them as read. Try again.",
+  "inboxSettings": "Notification settings",
+  "inboxEmpty": "You don't have any notifications yet. Here you'll see your goals, budgets and upcoming payments.",
+  "inboxMore": "See earlier notifications",
+  "inboxUnreadLabel": "Unread",
+  "inboxToday": "Today",
+  "inboxYesterday": "Yesterday",
+  "voiceTitle": "Voice entry",
+  "voiceDictate": "Dictate",
+  "voiceStop": "Stop",
+  "voiceHint": "Tap the microphone and say your expense or income, for example: “Lunch 35 on the Visa”.",
+  "voiceListening": "Listening… tap to stop (up to 60 seconds).",
+  "voiceProcessing": "Understanding what you said…",
+  "voiceCancel": "Cancel",
+  "voiceWriteLabel": "Or type it",
+  "voiceWriteHint": "Taxi 20 in cash",
+  "voiceSend": "Send",
+  "voicePrivacy": "Audio is not stored · your balances never go to the AI",
+  "voiceConfirmTitle": "Review and confirm",
+  "voiceCategory": "Category",
+  "voiceAccount": "Account",
+  "voiceDate": "Date",
+  "voiceToday": "Today",
+  "voiceMissing": "Missing",
+  "voiceMissingAmount": "Amount missing",
+  "voiceNoAccountIn": "You don't have an account in {currency}. Create one or record it in another account?",
+  "@voiceNoAccountIn": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceCreateAccount": "Create an account",
+  "voiceOtherAccount": "Record it in another account",
+  "voiceCorrect": "Edit",
+  "voiceConfirm": "Confirm",
+  "voiceErrorMic": "To dictate, allow the microphone in your phone's settings.",
+  "voiceErrorFailed": "We couldn't understand what you said. Try again or type it.",
+  "voiceErrorPlanLimit": "You've used all your plan's voice entries this month.",
+  "voiceErrorAudio": "The audio couldn't be sent. Record again, up to 60 seconds.",
+  "voiceErrorQueue": "Voice entry isn't available right now. Try again in a little while.",
+  "voiceQuota": "{used} / {limit}",
+  "@voiceQuota": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceQuotaLabel": "{used} of {limit} voice entries used this month",
+  "@voiceQuotaLabel": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceListHint": "Your phrase had {count} transactions. Tap one to edit it.",
+  "@voiceListHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceConfirmAll": "Confirm {count}",
+  "@voiceConfirmAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceSavedAll": "{count, plural, =1{Transaction recorded} other{{count} transactions recorded}}",
+  "@voiceSavedAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsPlan": "Plan",
+  "plansTitle": "Plans",
+  "plansClose": "Close",
+  "plansBilling": "How to pay",
+  "plansMonthly": "Monthly",
+  "plansYearly": "Yearly",
+  "plansFree": "Free",
+  "plansPerMonth": "per month",
+  "plansPerYear": "per year",
+  "plansSaving": "Save {pct} %",
+  "@plansSaving": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "plansUnlimited": "Unlimited",
+  "plansCash": "Cash",
+  "plansIncluded": "Included",
+  "plansNotIncluded": "Not included",
+  "plansCurrent": "Your plan",
+  "plansYourPlan": "Your plan: {name}",
+  "@plansYourPlan": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "plansUsage": "{used} of {limit}",
+  "@plansUsage": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plansLimitReached": "You've reached your plan's limit on: {features}",
+  "@plansLimitReached": {
+    "placeholders": {
+      "features": {
+        "type": "String"
+      }
+    }
+  },
+  "plansFeature": "What's included",
+  "plansChoose": "Choose {name}",
+  "@plansChoose": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "plansSoon": "Soon you'll be able to pay for a plan in the app. For now everyone uses the Free plan.",
+  "plansKeepFree": "Stay on Free",
+  "plansStatusTrial": "On trial",
+  "plansStatusGrace": "Check your payment",
+  "plansStatusOnHold": "Payment pending: you have the Free plan's limits",
+  "categoriesMore": "More ({count})",
+  "categoriesFewer": "Less",
+  "statusNotFoundCode": "Error 404",
+  "statusNotFoundTitle": "This screen doesn't exist",
+  "statusNotFoundBody": "The link may be wrong or the screen may have moved.",
+  "statusNotFoundHome": "Go to the Map",
+  "planLimitTitle": "You've reached your plan's limit",
+  "planLimitBody": "{feature}: {used} of {limit}. Change your plan to get more.",
+  "planLimitSeePlans": "See plans",
+  "planLimitLeft": "{left} of {limit} left this month",
+  "plansChanged": "Done: you now have the {name} plan",
+  "plansNoCharge": "No charge for now: the change is immediate and you can switch back anytime.",
+  "plansChooseFree": "Go back to {name}",
+  "plansChangeError": "We couldn't change your plan. Try again.",
+  "plansDowngradeNote": "Moving to a smaller plan deletes nothing: what you have stays, but you can't create more until you're within the limit.",
+  "recurringCurrency": "Currency",
+  "recurringPayWith": "Which account do you pay with?",
+  "recurringPayPickAccount": "Pick the account you pay with",
+  "errorAccountInsufficient": "The account doesn't have enough balance",
+  "goalsErrorNameTaken": "You already have a goal with that name",
+  "mapNoticesUnread": "{count, plural, =1{1 unread notification} other{{count} unread notifications}}",
+  "onboardingExpenseDue": "Due {date}",
+  "mapDueTitle": "{count, plural, =1{You have a payment due today} other{You have {count} payments due today}}",
+  "mapDueHint": "Pay it now and pick the account: cash or card.",
+  "mapDuePay": "Pay",
+  "mapForecastVariable": "It also subtracts your everyday spending, per month:",
+  "voiceNotInPlanTitle": "Voice entry is part of the paid plans",
+  "voiceNotInPlanBody": "With Premium you dictate your expenses and income and MoneyMap records them for you.",
+  "categoriesErrorEmoji": "Category names can't have emojis: the icon already shows it",
+  "recurringOverdue": "Was due on {date}",
+  "recurringDueToday": "Due today",
+  "recurringDueOn": "Due on {date}",
+  "recurringPaidAfter": "Paid after the {date} one",
+  "recurringErrorDuplicate": "You already have the same one: same name, amount and frequency",
+  "onboardingCardBalanceRequired": "Enter the card's balance, even if it's 0",
+  "mapThisMonth": "{month} · this month",
+  "mapPastMonthNote": "What came in, what went out and what you saved that month. Safe to Spend and To pay are only for the current month.",
+  "mapPastMonthBalance": "Balance at the end",
+  "mapPastMonthMovements": "See {month}'s transactions",
+  "mapBackToNow": "Back to this month",
+  "receiptTitle": "Receipt",
+  "receiptAttach": "Attach a photo of the receipt",
+  "receiptCamera": "Take a photo",
+  "receiptGallery": "Choose from gallery",
+  "receiptReplace": "Change photo",
+  "receiptRemove": "Remove",
+  "receiptAttached": "Receipt saved",
+  "receiptRemoved": "Receipt removed",
+  "receiptLoadError": "We couldn't load the photo. Tap to try again.",
+  "receiptErrorInvalid": "The photo must be a JPEG, PNG or WebP of up to 5 MB",
+  "receiptSemantics": "Photo of the receipt. Tap to see it full size.",
+  "quickAddNeedBoth": "Enter the amount and choose a category to save",
+  "quickAddNeedAmount": "Enter the amount to save",
+  "quickAddNeedCategory": "Choose a category to save",
+  "receiptAttachOptional": "Attach receipt",
+  "receiptOptional": "Optional",
+  "receiptAttachedLabel": "Receipt attached",
+  "receiptReminderTitle": "Save without a receipt?",
+  "receiptReminderBody": "We recommend uploading a photo of the ticket or invoice: that way you keep proof of every expense. You can attach it now or later, from the expense.",
+  "receiptReminderSkip": "Save without receipt",
+  "receiptReminderAttach": "Attach receipt",
+  "receiptReminderDontShow": "Don't show this again",
+  "agendaErrorNotFound": "The event was not found or was deleted.",
+  "agendaErrorValidation": "The event data is not valid.",
+  "agendaLoadError": "Could not load the activity.",
+  "agendaFormLoadError": "Could not load the event.",
+  "agendaEventNotFound": "Event not found",
+  "agendaDetailTitle": "Activity Details",
+  "agendaNewTitle": "New Activity",
+  "agendaEditTitle": "Edit Activity",
+  "agendaSettingsTitle": "Agenda Settings",
+  "agendaSync": "Sync",
+  "agendaSettingsTooltip": "Settings",
+  "agendaFilters": "Filters",
+  "agendaCreate": "Create Activity",
+  "agendaSaveChanges": "Save changes",
+  "agendaSaving": "Saving...",
+  "agendaDelete": "Delete",
+  "agendaEdit": "Edit",
+  "agendaCancel": "Cancel",
+  "agendaSeeAll": "See all",
+  "agendaApplyFilters": "Apply filters",
+  "agendaClearFilters": "Clear",
+  "agendaViewList": "List",
+  "agendaViewCalendar": "Calendar",
+  "agendaViewDay": "Day",
+  "agendaFilterAll": "All",
+  "agendaFilterActivities": "Activities",
+  "agendaFilterPayments": "Payments",
+  "agendaBackToCalendar": "Back to calendar",
+  "agendaEmptyTitle": "No scheduled events",
+  "agendaEmptyBody": "Tap \"+\" to create a new activity or reminder.",
+  "agendaPaymentsSection": "Scheduled fixed payments",
+  "agendaToday": "Today",
+  "agendaTomorrow": "Tomorrow",
+  "agendaNextDue": "Next due: {date}",
+  "agendaPayment": "Payment",
+  "agendaUpcomingEvents": "Upcoming events",
+  "agendaNoUpcomingEvents": "No upcoming events.",
+  "agendaFieldDate": "Date",
+  "agendaFieldSchedule": "Time",
+  "agendaFieldRecurrence": "Repetition",
+  "agendaFieldDescription": "Description",
+  "agendaFieldFrom": "From",
+  "agendaFieldUntil": "Until",
+  "agendaTitleLabel": "Title *",
+  "agendaTitleHint": "E.g. Training, Meeting with client",
+  "agendaTitleRequired": "Title is required",
+  "agendaTitleMaxLength": "Maximum 120 characters",
+  "agendaDescriptionLabel": "Description (optional)",
+  "agendaDescriptionHint": "Add notes or details...",
+  "agendaActivityTypeLabel": "Activity type",
+  "agendaRepeatLabel": "Repeat (optional)",
+  "agendaSchedulePayment": "Schedule payment",
+  "agendaRecurrenceNone": "Does not repeat",
+  "agendaRecurrenceWeekly": "Every week",
+  "agendaRecurrenceMonthly": "Every month",
+  "agendaRecurrenceYearly": "Every year",
+  "agendaReminderNone": "No reminder",
+  "agendaReminderAtEvent": "At the event time",
+  "agendaReminderMinutes": "{minutes} minutes before",
+  "agendaReminderHour": "1 hour before",
+  "agendaReminderHours": "{hours} hours before",
+  "agendaReminderDay": "1 day before",
+  "agendaSport": "Sport",
+  "agendaStudy": "Study",
+  "agendaWork": "Work",
+  "agendaMeeting": "Meeting",
+  "agendaAppointment": "Appointment",
+  "agendaPersonal": "Personal",
+  "agendaOther": "Other",
+  "agendaDeleteTitle": "Delete this activity?",
+  "agendaDeleteBody": "This action cannot be undone. All future occurrences of \"{title}\" will be deleted.",
+  "agendaExternalCalendar": "External calendar",
+  "agendaGoogleCalendar": "Google Calendar",
+  "agendaComingSoon": "Coming soon",
+  "agendaRemindersSection": "Reminders",
+  "agendaRemindersTitle": "Activity reminders",
+  "agendaRemindersLead": "Get notified before your activities start",
+  "agendaLeadTime": "Lead time",
+  "agendaDefaultView": "Default view",
+  "agendaViewListDay": "List grouped by day",
+  "agendaViewCalendarMonth": "Monthly calendar",
+  "agendaSyncConnect": "Connect your calendar",
+  "agendaSyncBody": "Sync your events with external calendars to see your activities and finances in one place.",
+  "agendaSyncPhase2": "Integration under development (Phase 2)",
+  "agendaActivity": "Activity",
+  "agendaReminder": "Reminder",
+  "agendaCalendars": "Calendars",
+  "agendaMyCalendar": "My calendar",
+  "agendaErrorNetwork": "Check your connection and try again"
+}
