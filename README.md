@@ -1,6 +1,6 @@
-# MoneyMap App
+# Cuadra App
 
-App de MoneyMap para iOS, Android y web: registrar gastos e ingresos en segundos y ver hacia dónde va el dinero. Flutter 3 con Riverpod y go_router.
+App de Cuadra para iOS, Android y web: registrar gastos e ingresos en segundos y ver hacia dónde va el dinero. Flutter 3 con Riverpod y go_router.
 
 Antes de programar, lee `AGENTS.md`, `docs/constitution.md` y la spec activa en `docs/specs/`.
 
